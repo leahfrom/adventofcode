@@ -1,0 +1,8 @@
+# Compiled Swift binaries: ignore all files without an extension
+*
+!*.*
+!*/
+
+# The negation above would re-include the inputs, so ignore them again here
+testInput.txt
+puzzleInput.txt
