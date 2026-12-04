@@ -7,7 +7,7 @@
 |                                                | part A                               | part B                               |
 | ---------------------------------------------- | ------------------------------------ | ------------------------------------ |
 | [day 1](https://adventofcode.com/2026/day/1)   | [`0.91 ms`](./solutions/01/index.ts) | [`0.78 ms`](./solutions/01/index.ts) |
-| [day 2](https://adventofcode.com/2026/day/2)   |                                      |                                      |
+| [day 2](https://adventofcode.com/2026/day/2)   | [`0.35 ms`](./solutions/02/index.ts) | [`8.56 ms`](./solutions/02/index.ts) |
 | [day 3](https://adventofcode.com/2026/day/3)   |                                      |                                      |
 | [day 4](https://adventofcode.com/2026/day/4)   |                                      |                                      |
 | [day 5](https://adventofcode.com/2026/day/5)   |                                      |                                      |
